@@ -1,0 +1,30 @@
+# Site settings — GitHub Pages builds this with Jekyll + the minima theme
+title: Tom Scheffers
+description: >-
+  Notes and ideas.
+author: Tom Scheffers
+github_username: TomScheffers
+# twitter_username: yourhandle
+# email: you@example.com   # shown in the footer if set
+
+# Repo is "blog", so the site lives at https://tomscheffers.github.io/blog/
+# (baseurl must match the repo name)
+url: "https://tomscheffers.github.io"
+baseurl: "/blog"
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Only these pages show up in the top nav
+header_pages:
+  - about.md
+
+permalink: /:year/:month/:day/:title.html
+show_excerpts: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
