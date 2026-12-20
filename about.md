@@ -1,6 +1,6 @@
 ---
 layout: page
-title: About
+title: Over
 permalink: /about/
 ---
 Ik ben Tom Scheffers en denk vaak na over het leven en wat de toekomst ons zal brengen. Op deze website schrijf ik korte verhaaltjes over filosofische gedachten spinsels over de toekomst en de zin van het leven.
@@ -17,4 +17,3 @@ Links:
 - Clara Intelligence: [claraintelligence.nl](https://claraintelligence.nl)
 - LinkedIn: [Tom Scheffers](https://www.linkedin.com/in/tlscheffers/)
 - GitHub: [TomScheffers](https://github.com/TomScheffers)
-- LinkedIn: 
